@@ -1059,6 +1059,9 @@ border-color: var(--pri-color);
 footer.one .overlay {
 	background: var(--ftbackcolor);
 }
+footer[style*="background-image"] .overlay {
+    background: #171e2b80;  
+}
 footer.one {
 	background: var(--box-color2);
 }

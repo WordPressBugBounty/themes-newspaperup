@@ -119,8 +119,6 @@ class Newspaperup_Enqueue_Scripts {
 		wp_enqueue_script('newspaperup-dark', NEWSPAPERUP_THEME_URI . 'js/dark.js' , array('jquery'), NEWSPAPERUP_THEME_VERSION);
 	
 		theme_options_color();
-	
-		theme_options_dark_color();
 	}
 
 	/**
