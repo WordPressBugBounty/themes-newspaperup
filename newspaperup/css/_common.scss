@@ -191,10 +191,10 @@ blockquote {
     margin-bottom: 32px;
 }
 blockquote::before {
-	content: "\f10d";
+	content: "\f205";
 	display: table;
 	float: left;
-	font-family: 'Font Awesome 5 Free';
+	font-family: 'dashicons';
 	font-size: 28px;
 	margin-top: 6px;
 	font-weight: 900;

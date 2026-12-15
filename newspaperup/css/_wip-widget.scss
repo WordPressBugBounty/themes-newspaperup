@@ -441,24 +441,23 @@
             border-bottom: 1px solid;
 
             &::before {
-                content: "\";
-                font-family: 'Font Awesome 6 Free';
+                content: "\f110";
+                font-family: "dashicons";
                 font-weight: 600;
                 margin-right: 8px;
                 font-size: 14px;
             }
             &:nth-child(2)::before{
-                content: '\';
+                content: '\f310';
             }
             &:nth-child(3)::before{
-                content: '\';
+                content: '\f303';
             }
             &:nth-child(4)::before{
-                content: '\';
+                content: '\f101';
             }
             &:nth-child(5)::before{
-                content: '\';
-                font-family: "dashicons";
+                content: '\f324';
             }
         } 
     }
