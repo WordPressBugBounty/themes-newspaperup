@@ -2820,10 +2820,19 @@ footer.one .bs-footer-copyright {
   line-height: 36px;
   position: relative;
   z-index: 1;
-  display: block;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
   border-radius: 50%;
   overflow: hidden;
+  text-decoration: none;
   transition: all 0.2s;
+}
+.post-share-icons a span {
+  width: inherit;
+  height: inherit;
+  line-height: inherit;
+  font-size: 23px;
 }
 
 /*----- blog-post single -----*/

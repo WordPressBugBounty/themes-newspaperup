@@ -389,30 +389,30 @@ function newspaperup_social_share_post($post) {
     <div class="post-share">
         <div class="post-share-icons cf">                
             <a class="facebook" href="<?php echo esc_url($facebook_url); ?>" class="link " target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-facebook"></i>
+                <span class="dashicons dashicons-facebook-alt"></span>
             </a>
             <a class="twitter" href="<?php echo esc_url($twitter_url); ?>" class="link " target="_blank" rel="noopener noreferrer">
                 <i class="fa-brands fa-x-twitter"></i>
             </a>
             <a class="envelope" href="<?php echo esc_url($email_url); ?>" class="link " target="_blank" >
-                <i class="fas fa-envelope-open"></i>
+                <span class="dashicons dashicons-email"></span>
             </a>
             <a class="linkedin" href="<?php echo esc_url($linkedin_url); ?>" class="link " target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-linkedin"></i>
+                <span class="dashicons dashicons-linkedin"></span>
             </a>
             <a href="javascript:pinIt();" class="pinterest" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-pinterest"></i>
+                <span class="dashicons dashicons-pinterest"></span>
             </a>
             <a class="telegram" href="<?php echo esc_url($telegram_url); ?>" target="_blank" rel="noopener noreferrer">
                 <i class="fab fa-telegram"></i>
             </a>
             <a class="whatsapp" href="<?php echo esc_url($whatsapp_url); ?>" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-whatsapp"></i>
+                <span class="dashicons dashicons-whatsapp"></span>
             </a>
             <a class="reddit" href="<?php echo esc_url($reddit_url); ?>" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-reddit"></i>
+                <span class="dashicons dashicons-reddit"></span>
             </a>
-            <a class="print-r" href="javascript:window.print()"> <i class="fas fa-print"></i></a>
+            <a class="print-r" href="javascript:window.print()"><span class="dashicons dashicons-printer"></span></a>
         </div>
     </div>
 <?php } }

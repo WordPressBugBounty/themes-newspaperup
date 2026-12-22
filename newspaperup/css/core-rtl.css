@@ -2640,18 +2640,26 @@ footer.one .bs-footer-copyright {
   justify-content: center;
   margin-top: 10px;
 }
-.post-share-icons a {
+.post-share-icons a {  
   width: 36px;
   height: 36px;
-  margin-right: 0.538rem;
+  margin-left: 0.538rem;
   text-align: center;
   line-height: 36px;
   position: relative;
   z-index: 1;
-  display: block;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
   border-radius: 50%;
   overflow: hidden;
   transition: all 0.2s;
+  span{
+    width: inherit;
+    height: inherit;
+    line-height: inherit;
+    font-size: 25px;
+  }
 }
 /*----- blog-post single -----*/
 .bs-blog-post.single.head_one {

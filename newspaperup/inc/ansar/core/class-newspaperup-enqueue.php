@@ -79,6 +79,8 @@ class Newspaperup_Enqueue_Scripts {
 	
 		wp_enqueue_script('jquery-cookie', NEWSPAPERUP_THEME_URI . 'js/jquery.cookie.min.js', array('jquery'), NEWSPAPERUP_THEME_VERSION);
 
+		wp_enqueue_style('dashicons');
+
 		newspaperup_customize_options();
 	}
 	
